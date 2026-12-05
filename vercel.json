@@ -1,6 +1,6 @@
 {
   "framework": null,
   "installCommand": "echo skip-install",
-  "buildCommand": "node vd2.js && echo static placeholder",
+  "buildCommand": "echo static placeholder",
   "outputDirectory": "public"
 }
